@@ -1,0 +1,73 @@
+/* ========== صفحة الحساب ========== */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&display=swap');
+
+:root {
+  --accent: #ff7675; /* لون أحمر مميز للحساب */
+  --bg: #fff8f8;
+  --card: #ffffff;
+  --text: #111;
+  --muted: #555;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Noto Kufi Arabic', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+}
+
+.brand { font-weight: 800; font-size: 1.4rem; color: var(--accent); }
+nav a { margin-left: 16px; color: var(--text); text-decoration: none; font-weight: 600; }
+nav a:hover { color: var(--accent); }
+
+.container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 18px;
+  transition: transform 0.2s;
+}
+
+.card:hover { transform: translateY(-5px); }
+.card h3 { color: var(--accent); }
+
+.btn {
+  background: var(--accent);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
